@@ -12,7 +12,7 @@ libraryDependencies += "com.typesafe.slick" %% "slick-testkit"        % "3.6.1" 
 
 libraryDependencies += "org.scalatest"      %% "scalatest"            % "3.2.20"     % "test"
 
-libraryDependencies += "com.h2database"      % "h2"                   % "2.5.252"   % "test"
+libraryDependencies += "com.h2database"      % "h2"                   % "2.6.260"   % "test"
 
 libraryDependencies += "org.xerial"          % "sqlite-jdbc"          % "3.54.1.0"    % "test" // latest version that works
 
